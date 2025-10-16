@@ -2,7 +2,6 @@ package com.pedro.cadastro_usuario.controller;
 
 import com.pedro.cadastro_usuario.business.UsuarioService;
 import com.pedro.cadastro_usuario.insfrastructure.entitys.Usuario;
-import jakarta.persistence.Id;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
